@@ -14,11 +14,10 @@ However, I would still recommend mitigating the risks. Laptop theft deserves par
 This is a possible high-impact outcome, even though its estimated annual loss is below the appetite threshold.
 If a risk became Amber, I would plan additional controls and monitor it. If it became Red, I would escalate it and take urgent action to reduce the risk.
 
-4. Do the financial estimates agree with the course risk scores of 16, 15 and 8?
-The course scores relate to different worked examples:
-* 16: A password being guessed.
-* 15: Payment card details being stored in a spreadsheet.
-* 8: The hosting site being unavailable on a Saturday.
-These are not the four risks in my register, so the scores cannot be directly compared with my financial estimates.
-The two methods measure different things. The course scores consider likelihood and impact, while my estimates calculate the expected financial loss over a year.
-Financial loss is only one part of risk assessment. We must also consider the effect on business operations, data security, reputation, customer trust and other business consequences.
+4. Please compare your numbers with R01 (password guessed) and R02 (host down on a Saturday) from the template. 
+The course scored them 16 and 8. Which costs more per year in your sheet? Does that order agree with the course scores, or not? Why might it differ?
+Answer:
+R01, password guessed, costs more per year in my spreadsheet. Using annual loss before controls - €3,900 compared with €3,075 for R02. 
+This agrees with the course scores, where R01 scored 16 and R02 scored 8.
+However, I think the results may differ in other cases because the course scores risks using a risk-scoring method, while the spreadsheet estimates the financial loss per year using the likelihood of an event and its potential financial impact. 
+These methods measure risk differently, so they may not always produce the same ranking.
