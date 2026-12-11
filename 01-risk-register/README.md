@@ -1,3 +1,5 @@
+Risk register assignment
+
 1. Which risk is biggest before controls?
 Ransomware has the highest estimated annual loss before controls, at approximately €1,775.
 
