@@ -1,15 +1,17 @@
 1. Which risk is biggest before controls?
-Ransomware has the highest estimated annual loss before controls, at approximately €1,783.
+Ransomware has the highest estimated annual loss before controls, at approximately €1,775.
 
 2. Which risk is biggest after controls?
-Ransomware remains the biggest risk after controls, at approximately €1,783.
-Payment fraud reduces slightly from €140 to €126, based on an assumed 10% reduction in frequency because the payment provider processes card payments. This reduction is an estimate, as the case does not confirm the provider's specific fraud controls.
+Ransomware remains the biggest risk after controls, at approximately €1,775.
+Payment fraud reduces slightly from €140 to €126, based on an assumed 10% reduction in frequency because the payment provider processes card payments. 
+This reduction is an estimate, as the case does not confirm the provider's specific fraud controls.
 The other risks have no confirmed existing controls in the case that would justify reducing their estimates.
 
 3. What would you do about any Amber or Red risks?
 Based on the estimated annual losses and the stated risk appetite of €2,500, all four risks are currently Green.
 Therefore, none is Amber or Red based on the annual loss estimates.
-However, I would still recommend mitigating the risks. Laptop theft deserves particular attention because a data breach could cost up to €20,000 in response costs alone, before considering lost business. This is a possible high-impact outcome, even though its estimated annual loss is below the appetite threshold.
+However, I would still recommend mitigating the risks. Laptop theft deserves particular attention because a data breach could cost up to €20,000 in response costs alone, before considering lost business. 
+This is a possible high-impact outcome, even though its estimated annual loss is below the appetite threshold.
 If a risk became Amber, I would plan additional controls and monitor it. If it became Red, I would escalate it and take urgent action to reduce the risk.
 
 4. Do the financial estimates agree with the course risk scores of 16, 15 and 8?
